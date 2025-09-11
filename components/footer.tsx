@@ -63,16 +63,16 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start">
                 <MapPin className="h-4 w-4 sm:h-5 sm:w-5 mr-2 text-red-500 mt-0.5" />
-                <span className="text-sm sm:text-base">Curaubamba, Parcoy - La Libertad</span>
-              </li>
-              <li className="flex items-center">
-                <Phone className="h-4 w-4 sm:h-5 sm:w-5 mr-2 text-red-500" />
-                <span className="text-sm sm:text-base">+123 456 7890</span>
+                <span className="text-sm sm:text-base">Curaubamba, Parcoy – Pataz, La Libertad, Perú ✅</span>
               </li>
               <li className="flex items-center">
                 <Mail className="h-4 w-4 sm:h-5 sm:w-5 mr-2 text-red-500" />
-                <span className="text-sm sm:text-base">info@nuevoamanecer.com</span>
+                <span className="text-sm sm:text-base">com.campesinanuevoamancer@gmail.com</span>
               </li>
+              {/*<li className="flex items-center">
+                <Phone className="h-4 w-4 sm:h-5 sm:w-5 mr-2 text-red-500" />
+                <span className="text-sm sm:text-base">+123 456 7890</span>
+              </li>*/}
             </ul>
           </div>
         </div>

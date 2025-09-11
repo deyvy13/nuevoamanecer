@@ -13,34 +13,49 @@ export default function DirectivaPage() {
 
   const directivos = [
     {
-      nombre: "Carlos Rodríguez",
-      cargo: "Director General",
-      bio: "Con más de 25 años de experiencia en el sector, Carlos ha liderado la transformación de la empresa hacia un modelo más sostenible e innovador.",
+      nombre: "Elvis Marco Morena Murga",
+      cargo: "Presidente",
+      bio: "Es la máxima autoridad de la comunidad. Representa legalmente a la organización, convoca y dirige las asambleas, coordina actividades y vela por el cumplimiento de los acuerdos.",
     },
     {
-      nombre: "Ana Martínez",
-      cargo: "Directora de Operaciones",
-      bio: "Especialista en optimización de procesos y gestión de recursos, Ana ha implementado sistemas que han mejorado significativamente la eficiencia operativa.",
+      nombre: "Faustino Moreno Ruiz",
+      cargo: "Vicepresidente",
+      bio: "Apoya al presidente en sus funciones y lo reemplaza en caso de ausencia. También puede encargarse de coordinar comisiones o tareas específicas.",
     },
     {
-      nombre: "Miguel Sánchez",
-      cargo: "Director de Ganadería",
-      bio: "Veterinario de formación, Miguel ha revolucionado nuestras prácticas ganaderas implementando métodos sostenibles y de bienestar animal.",
+      nombre: "Luis Alberto Contreras Soplas",
+      cargo: "Secretario",
+      bio: "Se encarga de redactar las actas de las reuniones, llevar los registros oficiales, conservar la documentación y garantizar la comunicación interna de la comunidad.",
     },
     {
-      nombre: "Laura Gómez",
-      cargo: "Directora de Minería",
-      bio: "Ingeniera de minas con un enfoque en prácticas sostenibles, Laura lidera nuestras operaciones mineras con un compromiso con el medio ambiente.",
+      nombre: "Royser Calderón Romero",
+      cargo: "Tesorero",
+      bio: "Administra los recursos económicos de la comunidad. Lleva la contabilidad, cobra cuotas, realiza pagos autorizados y presenta informes financieros.",
     },
     {
-      nombre: "Javier López",
-      cargo: "Director de Agricultura",
-      bio: "Agrónomo especializado en cultivos sostenibles, Javier ha implementado técnicas innovadoras que han aumentado la productividad mientras reducen el impacto ambiental.",
+      nombre: "Carlos Honores Cruz Ruiz",
+      cargo: "Fiscal",
+      bio: "Supervisa y controla que los acuerdos, normas y recursos se manejen de forma correcta y transparente. Actúa como órgano de control interno.",
     },
     {
-      nombre: "Elena Torres",
-      cargo: "Directora Financiera",
-      bio: "Con una sólida formación en finanzas y economía, Elena ha asegurado la estabilidad financiera de la empresa mientras impulsa inversiones estratégicas.",
+      nombre: "Digmna Luz Contreras Ruiz",
+      cargo: "Vocal",
+      bio: "Participa en las sesiones de la directiva con voz y voto. Puede asumir funciones de apoyo o encargarse de tareas especiales que se le asignen.",
+    },
+    {
+      nombre: "Geiner Eladio Vigo Mendoza",
+      cargo: "Vocal",
+      bio: "Participa en las sesiones de la directiva con voz y voto. Puede asumir funciones de apoyo o encargarse de tareas especiales que se le asignen.",
+    },
+    {
+      nombre: "Maria Trinidad Ávila",
+      cargo: "Vocal",
+      bio: "Participa en las sesiones de la directiva con voz y voto. Puede asumir funciones de apoyo o encargarse de tareas especiales que se le asignen.",
+    },
+    {
+      nombre: "Laura Acelita Cruz Mendoza",
+      cargo: "Vocal",
+      bio: "Participa en las sesiones de la directiva con voz y voto. Puede asumir funciones de apoyo o encargarse de tareas especiales que se le asignen.",
     },
   ]
 
