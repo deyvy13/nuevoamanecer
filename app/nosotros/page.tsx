@@ -190,7 +190,7 @@ export default function NosotrosPage() {
       </section>
 
       {/* Timeline Section */}
-      <section className="py-8 sm:py-12 md:py-16 lg:py-24 bg-gray-50">
+      {/* <section className="py-8 sm:py-12 md:py-16 lg:py-24 bg-gray-50">
         <div className="container px-4">
           <div className="max-w-3xl mx-auto text-center mb-8 sm:mb-12">
             <h2 className="text-xl sm:text-2xl font-bold mb-4 text-black">
@@ -202,7 +202,7 @@ export default function NosotrosPage() {
           </div>
           <Timeline events={timelineEvents} />
         </div>
-      </section>
+      </section> */}
 
       <section className="py-8 sm:py-12 md:py-16 lg:py-24 bg-gray-50">
         <div className="container px-4">
