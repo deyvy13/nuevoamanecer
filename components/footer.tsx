@@ -1,5 +1,6 @@
 import Link from "next/link"
-import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react"
+//import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react"
+import { Mail, MapPin } from "lucide-react"
 
 export function Footer() {
   return (
@@ -11,7 +12,7 @@ export function Footer() {
             <p className="mb-4 text-sm sm:text-base">
               Liderando el desarrollo sostenible en ganadería, minería y agricultura con compromiso y visión de futuro.
             </p>
-            <div className="flex space-x-4">
+            {/* <div className="flex space-x-4">
               <Link href="#" className="text-gray-400 hover:text-white">
                 <Facebook className="h-4 w-4 sm:h-5 sm:w-5" />
                 <span className="sr-only">Facebook</span>
@@ -24,7 +25,7 @@ export function Footer() {
                 <Linkedin className="h-4 w-4 sm:h-5 sm:w-5" />
                 <span className="sr-only">LinkedIn</span>
               </Link>
-            </div>
+            </div> */}
           </div>
 
           <div>
@@ -63,11 +64,11 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start">
                 <MapPin className="h-4 w-4 sm:h-5 sm:w-5 mr-2 text-red-500 mt-0.5" />
-                <span className="text-sm sm:text-base">Curaubamba, Parcoy – Pataz, La Libertad, Perú ✅</span>
+                <span className="text-sm sm:text-base">Curaubamba, Parcoy – Pataz, La Libertad, Perú</span>
               </li>
               <li className="flex items-center">
                 <Mail className="h-4 w-4 sm:h-5 sm:w-5 mr-2 text-red-500" />
-                <span className="text-sm sm:text-base">com.campesinanuevoamancer@gmail.com</span>
+                <span className="text-sm sm:text-base">com.campesinanuevoamanecer@gmail.com</span>
               </li>
               {/*<li className="flex items-center">
                 <Phone className="h-4 w-4 sm:h-5 sm:w-5 mr-2 text-red-500" />

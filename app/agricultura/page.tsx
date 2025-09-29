@@ -26,7 +26,7 @@ export default function AgriculturaPage() {
         </div>
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
           <Image
-            src="/placeholder.svg?height=400&width=600"
+            src="/agricultura1.jpg"
             alt="Agricultura sostenible"
             fill
             className="object-cover"
@@ -138,7 +138,7 @@ export default function AgriculturaPage() {
 
       <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
-          <Image src="/placeholder.svg?height=400&width=600" alt="Tecnología agrícola" fill className="object-cover" />
+          <Image src="/agricultura2.png" alt="Tecnología agrícola" fill className="object-cover" />
         </div>
         <div>
           <h2 className="text-2xl font-bold mb-4">Tecnología e Innovación</h2>

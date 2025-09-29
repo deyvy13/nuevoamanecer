@@ -17,13 +17,8 @@ export default function MineriaPage() {
         <div>
           <h2 className="text-2xl font-bold mb-4">Minería Responsable</h2>
           <p className="text-gray-700 mb-4">
-            Nuestra división de minería se especializa en la extracción y procesamiento de minerales utilizando métodos
-            que minimizan el impacto ambiental. Nos comprometemos con prácticas mineras responsables que respetan el
-            entorno natural y las comunidades locales.
-          </p>
-          <p className="text-gray-700">
-            Implementamos tecnologías avanzadas para optimizar la eficiencia de nuestras operaciones mientras reducimos
-            nuestra huella ecológica, estableciendo nuevos estándares en la industria minera.
+            La minería artesanal ha evolucionado de prácticas rudimentarias a métodos organizados y sostenibles, consolidando al oro como principal recurso y motor económico de nuestra comunidad. Su extracción responsable no solo genera oportunidades, sino que también permite financiar proyectos e infraestructura que fortalecen el bienestar colectivo. Gracias al compromiso de los mineros y al manejo cuidadoso de los recursos, hemos consolidado un modelo de desarrollo que integra tradición, progreso y respeto por el medio ambiente.
+
           </p>
         </div>
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
@@ -32,14 +27,14 @@ export default function MineriaPage() {
       </div>
 
       <div className="bg-gray-50 rounded-xl p-8 mb-16">
-        <h2 className="text-2xl font-bold mb-6 text-center">Nuestros Servicios</h2>
+        <h2 className="text-2xl font-bold mb-6 text-center">Procesos Mineros</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold mb-3 text-red-700">Exploración Minera</h3>
             <p className="text-gray-700 mb-4">
-              Utilizamos tecnologías avanzadas para identificar y evaluar yacimientos minerales con precisión.
+              Realizamos cateos y estudios topográficos con métodos modernos que optimizan la búsqueda de vetas y minimizan el impacto ambiental, garantizando una planificación responsable antes de cada extracción.
             </p>
-            <ul className="space-y-2">
+            {/* <ul className="space-y-2">
               <li className="flex items-start">
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Estudios geológicos detallados</span>
@@ -52,14 +47,14 @@ export default function MineriaPage() {
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Evaluación de recursos</span>
               </li>
-            </ul>
+            </ul> */}
           </div>
           <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
-            <h3 className="text-xl font-semibold mb-3 text-red-700">Extracción Sostenible</h3>
+            <h3 className="text-xl font-semibold mb-3 text-red-700">Explotación Minera</h3>
             <p className="text-gray-700 mb-4">
-              Operaciones mineras que priorizan la seguridad y minimizan el impacto ambiental.
+              Con base en la exploración previa, extraemos minerales con equipos adecuados y personal capacitado, priorizando la seguridad, la eficiencia y prácticas sostenibles que protegen nuestro entorno.
             </p>
-            <ul className="space-y-2">
+            {/* <ul className="space-y-2">
               <li className="flex items-start">
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Minería subterránea segura</span>
@@ -72,9 +67,9 @@ export default function MineriaPage() {
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Técnicas de bajo impacto</span>
               </li>
-            </ul>
+            </ul> */}
           </div>
-          <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+          {/* <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold mb-3 text-red-700">Procesamiento de Minerales</h3>
             <p className="text-gray-700 mb-4">Transformación eficiente de minerales en productos de alto valor.</p>
             <ul className="space-y-2">
@@ -91,7 +86,7 @@ export default function MineriaPage() {
                 <span className="text-gray-700">Refinación de metales</span>
               </li>
             </ul>
-          </div>
+          </div> */}
         </div>
       </div>
 

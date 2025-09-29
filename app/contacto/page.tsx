@@ -1,9 +1,9 @@
 "use client"
 
 import type React from "react"
-
 import { useState } from "react"
 import { MapPin, Phone, Mail, Send } from "lucide-react"
+import Image from "next/image"
 
 export default function ContactoPage() {
   const [formData, setFormData] = useState({
@@ -51,12 +51,12 @@ export default function ContactoPage() {
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-4">
           <span className="text-red-700">Contáctanos</span>
         </h1>
-        <p className="text-lg text-gray-600">
+        {/* <p className="text-lg text-gray-600">
           Estamos aquí para responder a tus preguntas y ayudarte en lo que necesites
-        </p>
+        </p> */}
       </div>
 
-      <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+      <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto items-center">
         <div>
           <h2 className="text-2xl font-bold mb-6">Información de Contacto</h2>
 
@@ -67,20 +67,9 @@ export default function ContactoPage() {
               </div>
               <div>
                 <h3 className="font-semibold text-lg mb-1">Dirección</h3>
-                <p className="text-gray-700">Av. Principal 123</p>
-                <p className="text-gray-700">Ciudad, País</p>
-                <p className="text-gray-700">CP 12345</p>
-              </div>
-            </div>
-
-            <div className="flex items-start">
-              <div className="bg-red-100 p-3 rounded-full mr-4">
-                <Phone className="h-6 w-6 text-red-700" />
-              </div>
-              <div>
-                <h3 className="font-semibold text-lg mb-1">Teléfono</h3>
-                <p className="text-gray-700">+123 456 7890</p>
-                <p className="text-gray-700">+123 456 7891</p>
+                <p className="text-gray-700">Curaubamba</p>
+                <p className="text-gray-700">Pataz, Perú</p>
+                {/* <p className="text-gray-700">CP 12345</p> */}
               </div>
             </div>
 
@@ -90,13 +79,24 @@ export default function ContactoPage() {
               </div>
               <div>
                 <h3 className="font-semibold text-lg mb-1">Email</h3>
-                <p className="text-gray-700">info@empresa.com</p>
-                <p className="text-gray-700">ventas@empresa.com</p>
+                <p className="text-gray-700">com.campesinanuevoamanecer@gmail.com</p>
+                {/* <p className="text-gray-700">ventas@empresa.com</p> */}
               </div>
             </div>
+
+            {/* <div className="flex items-start">
+              <div className="bg-red-100 p-3 rounded-full mr-4">
+                <Phone className="h-6 w-6 text-red-700" />
+              </div>
+              <div>
+                <h3 className="font-semibold text-lg mb-1">Teléfono</h3>
+                <p className="text-gray-700">+123 456 7890</p>
+                <p className="text-gray-700">+123 456 7891</p>
+              </div>
+            </div> */}
           </div>
 
-          <div className="mt-10">
+          {/* <div className="mt-10">
             <h2 className="text-2xl font-bold mb-4">Horario de Atención</h2>
             <div className="bg-gray-50 p-4 rounded-lg">
               <p className="mb-2">
@@ -109,7 +109,18 @@ export default function ContactoPage() {
                 <span className="font-semibold">Domingos y Festivos:</span> Cerrado
               </p>
             </div>
-          </div>
+          </div> */}
+        </div>
+
+        {/* Imagen a la derecha */}
+        <div className="flex justify-center md:justify-end">
+          <Image
+            src="/logo-icon-comunidad-campesina-nuevo-amanecer.png"
+            alt="Logo Comunidad Campesina Nuevo Amanecer"
+            width={400}
+            height={400}
+            className="max-w-full h-auto object-contain"
+          />
         </div>
       </div>
 

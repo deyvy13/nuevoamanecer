@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { Check } from "lucide-react"
+//import { Check } from "lucide-react"
 
 export default function GanaderiaPage() {
   return (
@@ -15,29 +15,32 @@ export default function GanaderiaPage() {
         <div>
           <h2 className="text-2xl font-bold mb-4">Ganadería Sostenible</h2>
           <p className="text-gray-700 mb-4">
-            Nuestra división de ganadería se dedica a la cría y producción de ganado bovino, ovino y porcino bajo los
-            más altos estándares de calidad y bienestar animal. Implementamos prácticas sostenibles que respetan el
-            medio ambiente y garantizan la salud de nuestros animales.
+            Fomentamos actividades que fortalezcan la economía local y protejan el entorno. Nuestro programa de 
+            ganadería sostenible impulsa la crianza responsable de animales dentro de la comunidad minera, 
+            promoviendo prácticas respetuosas con el ambiente.
           </p>
-          <p className="text-gray-700">
-            Utilizamos tecnologías avanzadas para monitorear la salud del ganado, optimizar su alimentación y asegurar
-            condiciones óptimas en todas las etapas de producción.
+           <p className="text-gray-700">
+            Esta iniciativa, destinada al consumo y comercio interno, favorece la seguridad alimentaria y 
+            genera ingresos complementarios para la comunidad minera. Así demostramos que la minería y la 
+            producción ganadera pueden convivir en equilibrio, creando valor compartido y bienestar duradero.
           </p>
         </div>
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
-          <Image src="/placeholder.svg?height=400&width=600" alt="Ganadería sostenible" fill className="object-cover" />
+          <Image src="/ganado1.png" alt="Ganadería sostenible" fill className="object-cover" />
         </div>
       </div>
 
       <div className="bg-gray-50 rounded-xl p-8 mb-16">
-        <h2 className="text-2xl font-bold mb-6 text-center">Nuestros Servicios</h2>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <h2 className="text-2xl font-bold mb-6 text-center">Actividades</h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-2 gap-6">
           <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold mb-3 text-red-700">Cría de Ganado</h3>
             <p className="text-gray-700 mb-4">
-              Especialistas en la cría de razas seleccionadas por su calidad y adaptabilidad a diferentes entornos.
+              Impulsamos la crianza responsable de animales dentro de la comunidad minera, aplicando 
+              buenas prácticas de manejo, alimentación y cuidado sanitario. Esta labor fortalece la 
+              economía local y fomenta la sostenibilidad a largo plazo.
             </p>
-            <ul className="space-y-2">
+            {/* <ul className="space-y-2">
               <li className="flex items-start">
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Ganado bovino de alta calidad</span>
@@ -50,9 +53,9 @@ export default function GanaderiaPage() {
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Producción porcina sostenible</span>
               </li>
-            </ul>
+            </ul> */}
           </div>
-          <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+          {/* <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold mb-3 text-red-700">Producción Láctea</h3>
             <p className="text-gray-700 mb-4">
               Producción de leche y derivados lácteos de la más alta calidad, procesados con tecnología de vanguardia.
@@ -71,13 +74,15 @@ export default function GanaderiaPage() {
                 <span className="text-gray-700">Yogures y otros derivados</span>
               </li>
             </ul>
-          </div>
+          </div> */}
           <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold mb-3 text-red-700">Producción Cárnica</h3>
             <p className="text-gray-700 mb-4">
-              Procesamiento de carne bajo estrictos controles de calidad y seguridad alimentaria.
+              Llevamos a cabo una producción cárnica orientada al consumo y comercio interno, asegurando 
+              calidad, trazabilidad y respeto por el medio ambiente. Con ello promovemos el abastecimiento 
+              responsable y el bienestar de las familias de la zona.
             </p>
-            <ul className="space-y-2">
+            {/* <ul className="space-y-2">
               <li className="flex items-start">
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Cortes premium de res</span>
@@ -90,12 +95,12 @@ export default function GanaderiaPage() {
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Embutidos tradicionales</span>
               </li>
-            </ul>
+            </ul> */}
           </div>
         </div>
       </div>
 
-      <div className="mb-16">
+      {/* <div className="mb-16">
         <h2 className="text-2xl font-bold mb-6 text-center">Innovación y Tecnología</h2>
         <div className="grid md:grid-cols-2 gap-8 items-center">
           <div className="relative h-[300px] rounded-lg overflow-hidden shadow-lg">
@@ -139,7 +144,7 @@ export default function GanaderiaPage() {
             </ul>
           </div>
         </div>
-      </div>
+      </div> */}
 
       {/* <div className="bg-red-700 text-white rounded-xl p-8 text-center">
         <h2 className="text-2xl font-bold mb-4">¿Interesado en nuestros servicios ganaderos?</h2>
