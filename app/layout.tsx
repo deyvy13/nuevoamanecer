@@ -12,7 +12,9 @@ export const metadata: Metadata = {
   title: "Comunidad Campesina Nuevo Amanecer - Innovación y Excelencia",
   description:
     "Liderando el desarrollo sostenible en ganadería, minería y agricultura con compromiso y visión de futuro.",
-    generator: 'v0.dev'
+  icons: {
+    icon: "/icon-comunidad-campesina-nuevo-amanecer.ico",
+  },
 }
 
 export default function RootLayout({

@@ -29,7 +29,7 @@ export default function Home() {
         <div
           className="absolute inset-0 bg-cover bg-center z-0"
           style={{
-            backgroundImage: "url('/placeholder.svg?height=1080&width=1920')",
+            backgroundImage: "url('/fondo-nuevo-amanecer.jpg')",
             backgroundPosition: "center",
             backgroundSize: "cover",
           }}
