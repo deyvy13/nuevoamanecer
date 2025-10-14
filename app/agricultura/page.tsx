@@ -100,40 +100,33 @@ export default function AgriculturaPage() {
       </div> */}
 
       <div className="mb-16">
-        <h2 className="text-2xl font-bold mb-8 text-center">Cultivos más destacados</h2>
-        <div className="grid md:grid-cols-3 gap-6">
-          <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
-            <div className="bg-red-100 p-3 rounded-full mb-4">
-              <Leaf className="h-8 w-8 text-red-700" />
-            </div>
-            <h3 className="text-xl font-semibold mb-2">Siembra de papas</h3>
-            {/* <p className="text-gray-700">
-              Implementamos prácticas que no solo mantienen, sino que mejoran la salud del suelo, aumentando la
-              biodiversidad y capturando carbono.
-            </p> */}
+      <h2 className="text-2xl font-bold mb-8 text-center">Cultivos más destacados</h2>
+      <div className="grid md:grid-cols-3 gap-6">
+        {/* Papa */}
+        <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
+          <div className="bg-red-100 p-3 rounded-full mb-4 flex items-center justify-center">
+            <Image src="/patata.png" alt="Papa" width={50} height={50} className="rounded-full" />
           </div>
-          <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
-            <div className="bg-red-100 p-3 rounded-full mb-4">
-              <Leaf className="h-8 w-8 text-red-700" />
-            </div>
-            <h3 className="text-xl font-semibold mb-2">Siembra de maíz</h3>
-            {/* <p className="text-gray-700">
-              Utilizamos sistemas de riego por goteo y otras tecnologías para optimizar el uso del agua y reducir el
-              desperdicio.
-            </p> */}
+          <h3 className="text-xl font-semibold mb-2">Siembra de papas</h3>
+        </div>
+
+        {/* Maíz */}
+        <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
+          <div className="bg-red-100 p-3 rounded-full mb-4 flex items-center justify-center">
+            <Image src="/maiz.png" alt="Maíz" width={50} height={50} className="rounded-full" />
           </div>
-          <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
-            <div className="bg-red-100 p-3 rounded-full mb-4">
-              <Leaf className="h-8 w-8 text-red-700" />
-            </div>
-            <h3 className="text-xl font-semibold mb-2">Siembra de habas</h3>
-            {/* <p className="text-gray-700">
-              Reducimos el uso de pesticidas químicos mediante el empleo de enemigos naturales de las plagas y otras
-              técnicas ecológicas.
-            </p> */}
+          <h3 className="text-xl font-semibold mb-2">Siembra de maíz</h3>
+        </div>
+
+        {/* Haba */}
+        <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
+          <div className="bg-red-100 p-3 rounded-full mb-4 flex items-center justify-center">
+            <Image src="/haba.png" alt="Haba" width={50} height={50} className="rounded-full" />
           </div>
+          <h3 className="text-xl font-semibold mb-2">Siembra de habas</h3>
         </div>
       </div>
+    </div>
 
       <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
