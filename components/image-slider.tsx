@@ -32,7 +32,7 @@ export function ImageSlider({ images }: ImageSliderProps) {
   return (
     <div
       className={cn(
-        "relative w-full max-w-5xl mx-auto h-[200px] sm:h-[300px] md:h-[400px] lg:h-[500px] rounded-xl overflow-hidden transition-opacity duration-1000",
+        "relative w-full max-w-5xl mx-auto h-[300px] sm:h-[300px] md:h-[400px] lg:h-[666px] rounded-xl overflow-hidden transition-opacity duration-1000",
         isLoaded ? "opacity-100" : "opacity-0",
       )}
     >
@@ -51,9 +51,9 @@ export function ImageSlider({ images }: ImageSliderProps) {
           <Image src={image || "/placeholder.svg"} alt={`Slide ${index + 1}`} fill className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end">
             <div className="text-white p-4 sm:p-6 w-full">
-              <h3 className="text-lg sm:text-xl md:text-2xl font-bold mb-2">Proyecto {index + 1}</h3>
+              <h3 className="text-lg sm:text-xl md:text-2xl font-bold mb-2">Proyectos autónomos</h3>
               <p className="text-xs sm:text-sm md:text-base">
-                Descripción breve del proyecto destacando sus características principales.
+                
               </p>
             </div>
           </div>

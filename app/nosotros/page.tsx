@@ -55,7 +55,7 @@ export default function NosotrosPage() {
     },
     {
       title: "Compromiso",
-      description: "Estamos comprometidos con nuestros clientes, empleados y comunidades.",
+      description: "Estamos comprometidos con nuestros clientes, empleados y comuneros.",
       icon: <Users className="h-6 w-6" />,
     },
     {
@@ -115,7 +115,7 @@ export default function NosotrosPage() {
       {/* Indicador de progreso */}
       <div className="fixed top-20 right-4 z-40 hidden lg:block">
         <div className="flex flex-col items-center space-y-4">
-          {[0, 1, 2, 3].map((index) => (
+          {[0, 1, 2].map((index) => (
             <button
               key={index}
               className={`w-3 h-3 rounded-full transition-all duration-300 ${
@@ -164,25 +164,22 @@ export default function NosotrosPage() {
                 Nuestra Historia
               </h2>
               <p className="text-gray-700 mb-4 text-sm sm:text-base transition-all duration-300 group-hover:translate-x-1">
-                Fundada en 1985, la Comunidad Campesina Nuevo Amanecer ha crecido hasta convertirse en un referente en
-                los sectores de ganadería, minería y agricultura. A lo largo de más de tres décadas, hemos mantenido un
-                compromiso inquebrantable con la calidad, la innovación y la sostenibilidad.
+                Desde los inicios de los hacendados, y a través de la reforma agraria, se conformaron los primeros grupos campesinos que con el tiempo dieron lugar a las comunidades campesinas. Nuestra comunidad quedó oficialmente constituida en el año 2005, marcando un hito en la organización y en la búsqueda de un desarrollo sostenible.
               </p>
               <p className="text-gray-700 text-sm sm:text-base transition-all duration-300 group-hover:translate-x-1">
-                Desde nuestros humildes inicios, hemos expandido nuestras operaciones a nivel nacional e internacional,
-                siempre manteniendo los valores que nos han definido desde el primer día.
+                A lo largo de estos años, hemos fortalecido nuestras actividades productivas, integrando tanto la minería artesanal como la ganadería sostenible, siempre con un enfoque responsable y comprometido con el bienestar común. Hoy trabajamos unidos para generar oportunidades que fortalezcan la economía local, impulsen proyectos internos y mejoren la infraestructura de nuestro entorno.
               </p>
             </div>
             <div className="relative h-[250px] sm:h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg group order-1 md:order-2">
               <Image
-                src="/placeholder.svg?height=400&width=600"
+                src="/fondo-nuevo-amanecer.jpg?height=400&width=600"
                 alt="Historia de la empresa"
                 fill
                 className="object-cover transition-all duration-700 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
               <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent text-white opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-4 group-hover:translate-y-0">
-                <p className="font-medium text-sm sm:text-base">Más de 40 años de trayectoria</p>
+                <p className="font-medium text-sm sm:text-base"></p>
               </div>
             </div>
           </div>
@@ -217,21 +214,19 @@ export default function NosotrosPage() {
               <div className="mb-6 hover:shadow-lg hover:shadow-red-500/5 rounded-lg p-4 transition-all duration-300">
                 <h3 className="text-lg sm:text-xl font-semibold mb-2 text-red-700">Misión</h3>
                 <p className="text-gray-700 text-sm sm:text-base">
-                  Proporcionar soluciones innovadoras y sostenibles en los sectores de ganadería, minería y agricultura,
-                  contribuyendo al desarrollo económico y social de las comunidades donde operamos.
+                  Impulsar el desarrollo sostenible de nuestra comunidad, fortaleciendo la minería artesanal, la agricultura y la ganadería responsable para el bienestar común.
                 </p>
               </div>
               <div className="hover:shadow-lg hover:shadow-red-500/5 rounded-lg p-4 transition-all duration-300">
                 <h3 className="text-lg sm:text-xl font-semibold mb-2 text-red-700">Visión</h3>
                 <p className="text-gray-700 text-sm sm:text-base">
-                  Ser reconocidos globalmente como líderes en la implementación de prácticas sostenibles y tecnologías
-                  de vanguardia en nuestros sectores, estableciendo nuevos estándares de excelencia e innovación.
+                  Ser una comunidad unida y sostenible, referente en tradición, organización y progreso para nuestras futuras generaciones.
                 </p>
               </div>
             </div>
             <div className="relative h-[250px] sm:h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg md:order-first group">
               <Image
-                src="/placeholder.svg?height=400&width=600"
+                src="/proyectos01.jpg?height=400&width=600"
                 alt="Misión y visión"
                 fill
                 className="object-cover transition-all duration-700 group-hover:scale-110"

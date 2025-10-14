@@ -20,13 +20,12 @@ export default function AgriculturaPage() {
             garantizan la calidad de nuestros productos y la salud de los ecosistemas.
           </p>
           <p className="text-gray-700">
-            Utilizamos tecnologías avanzadas para optimizar el uso del agua, reducir la aplicación de agroquímicos y
-            mejorar la salud del suelo, estableciendo nuevos estándares en la producción agrícola responsable.
+           Estas actividades están orientadas principalmente al consumo y la sostenibilidad interna de nuestra comunidad, fortaleciendo su autosuficiencia y bienestar.
           </p>
         </div>
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
           <Image
-            src="/agricultura1.jpg"
+            src="/agricultura0.jpg"
             alt="Agricultura sostenible"
             fill
             className="object-cover"
@@ -34,7 +33,7 @@ export default function AgriculturaPage() {
         </div>
       </div>
 
-      <div className="bg-gray-50 rounded-xl p-8 mb-16">
+      {/* <div className="bg-gray-50 rounded-xl p-8 mb-16">
         <h2 className="text-2xl font-bold mb-6 text-center">Nuestros Cultivos</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
@@ -98,55 +97,54 @@ export default function AgriculturaPage() {
             </ul>
           </div>
         </div>
-      </div>
+      </div> */}
 
       <div className="mb-16">
-        <h2 className="text-2xl font-bold mb-8 text-center">Prácticas Sostenibles</h2>
+        <h2 className="text-2xl font-bold mb-8 text-center">Cultivos más destacados</h2>
         <div className="grid md:grid-cols-3 gap-6">
           <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
             <div className="bg-red-100 p-3 rounded-full mb-4">
               <Leaf className="h-8 w-8 text-red-700" />
             </div>
-            <h3 className="text-xl font-semibold mb-2">Agricultura Regenerativa</h3>
-            <p className="text-gray-700">
+            <h3 className="text-xl font-semibold mb-2">Siembra de papas</h3>
+            {/* <p className="text-gray-700">
               Implementamos prácticas que no solo mantienen, sino que mejoran la salud del suelo, aumentando la
               biodiversidad y capturando carbono.
-            </p>
+            </p> */}
           </div>
           <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
             <div className="bg-red-100 p-3 rounded-full mb-4">
               <Leaf className="h-8 w-8 text-red-700" />
             </div>
-            <h3 className="text-xl font-semibold mb-2">Gestión Eficiente del Agua</h3>
-            <p className="text-gray-700">
+            <h3 className="text-xl font-semibold mb-2">Siembra de maíz</h3>
+            {/* <p className="text-gray-700">
               Utilizamos sistemas de riego por goteo y otras tecnologías para optimizar el uso del agua y reducir el
               desperdicio.
-            </p>
+            </p> */}
           </div>
           <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
             <div className="bg-red-100 p-3 rounded-full mb-4">
               <Leaf className="h-8 w-8 text-red-700" />
             </div>
-            <h3 className="text-xl font-semibold mb-2">Control Biológico de Plagas</h3>
-            <p className="text-gray-700">
+            <h3 className="text-xl font-semibold mb-2">Siembra de habas</h3>
+            {/* <p className="text-gray-700">
               Reducimos el uso de pesticidas químicos mediante el empleo de enemigos naturales de las plagas y otras
               técnicas ecológicas.
-            </p>
+            </p> */}
           </div>
         </div>
       </div>
 
       <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
-          <Image src="/agricultura2.png" alt="Tecnología agrícola" fill className="object-cover" />
+          <Image src="/agricultura1.jpg" alt="Tecnología agrícola" fill className="object-cover" />
         </div>
         <div>
-          <h2 className="text-2xl font-bold mb-4">Tecnología e Innovación</h2>
+          <h2 className="text-2xl font-bold mb-4">Método</h2>
           <p className="text-gray-700 mb-4">
-            Nuestra división agrícola está a la vanguardia de la innovación tecnológica en el sector. Implementamos
-            soluciones de agricultura de precisión para optimizar nuestros cultivos y reducir nuestro impacto ambiental.
+            Se realizan riegos a gradiente mediante un canal madre que distribuye el agua de manera equitativa y controlada hacia los terrenos de cada comunero. Este sistema permite un uso eficiente del recurso hídrico, asegurando que cada parcela reciba la cantidad necesaria para el óptimo desarrollo de los cultivos y contribuyendo así a la sostenibilidad de nuestra producción agrícola.
           </p>
-          <ul className="space-y-3">
+          {/* <ul className="space-y-3">
             <li className="flex items-start">
               <Check className="h-5 w-5 text-red-700 mr-2 mt-0.5" />
               <span className="text-gray-700">Drones y sensores para monitoreo de cultivos</span>
@@ -163,7 +161,7 @@ export default function AgriculturaPage() {
               <Check className="h-5 w-5 text-red-700 mr-2 mt-0.5" />
               <span className="text-gray-700">Análisis de datos para optimizar la producción</span>
             </li>
-          </ul>
+          </ul> */}
         </div>
       </div>
 

@@ -13,7 +13,7 @@ export default function DirectivaPage() {
 
   const directivos = [
     {
-      nombre: "Elvis Marco Morena Murga",
+      nombre: "Elvis Marcos Moreno Murga",
       cargo: "Presidente",
       bio: "Es la máxima autoridad de la comunidad. Representa legalmente a la organización, convoca y dirige las asambleas, coordina actividades y vela por el cumplimiento de los acuerdos.",
     },

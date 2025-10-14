@@ -22,7 +22,7 @@ export default function MineriaPage() {
           </p>
         </div>
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
-          <Image src="/placeholder.svg?height=400&width=600" alt="Minería responsable" fill className="object-cover" />
+          <Image src="/mineria01.jpg?height=400&width=600" alt="Minería responsable" fill className="object-cover" />
         </div>
       </div>
 
@@ -69,10 +69,10 @@ export default function MineriaPage() {
               </li>
             </ul> */}
           </div>
-          {/* <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
-            <h3 className="text-xl font-semibold mb-3 text-red-700">Procesamiento de Minerales</h3>
-            <p className="text-gray-700 mb-4">Transformación eficiente de minerales en productos de alto valor.</p>
-            <ul className="space-y-2">
+          <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+            <h3 className="text-xl font-semibold mb-3 text-red-700">Comercialización de Minerales</h3>
+            <p className="text-gray-700 mb-4">Una vez realizado el anterior proceso, nuestra comunidad realiza la venta directa a los titulares de las concesiones interesadas.</p>
+            {/* <ul className="space-y-2">
               <li className="flex items-start">
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Trituración y molienda avanzada</span>
@@ -85,8 +85,8 @@ export default function MineriaPage() {
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
                 <span className="text-gray-700">Refinación de metales</span>
               </li>
-            </ul>
-          </div> */}
+            </ul> */}
+          </div>
         </div>
       </div>
 
@@ -99,8 +99,7 @@ export default function MineriaPage() {
             </div>
             <h3 className="text-xl font-semibold mb-2">Protección Ambiental</h3>
             <p className="text-gray-700">
-              Implementamos sistemas de gestión ambiental que van más allá de los requisitos regulatorios, protegiendo
-              ecosistemas y biodiversidad.
+              Realizamos una minería sostenible y eficiente, comprometidos con la reducción del impacto ambiental y el respeto por la flora y fauna local.
             </p>
           </div>
           <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
@@ -109,8 +108,8 @@ export default function MineriaPage() {
             </div>
             <h3 className="text-xl font-semibold mb-2">Rehabilitación de Tierras</h3>
             <p className="text-gray-700">
-              Nos comprometemos a restaurar las áreas mineras una vez finalizadas las operaciones, devolviendo la tierra
-              a su estado natural o mejorándola.
+              Restauramos las áreas mineras una vez finalizadas las operaciones, devolviendo la tierra
+              a su estado natural o mejorándola, además de limpiar cualquier residuo.
             </p>
           </div>
           <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
@@ -119,14 +118,13 @@ export default function MineriaPage() {
             </div>
             <h3 className="text-xl font-semibold mb-2">Desarrollo Comunitario</h3>
             <p className="text-gray-700">
-              Trabajamos estrechamente con las comunidades locales, generando empleo y apoyando iniciativas de
-              desarrollo social y económico.
+              Brindamos una mejor calidad de vida a nuestros comuneros mediante la generación de empleo, el desarrollo de infraestructura y la mejora continua de nuestra comunidad.
             </p>
           </div>
         </div>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+      {/* <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
           <Image src="/placeholder.svg?height=400&width=600" alt="Tecnología minera" fill className="object-cover" />
         </div>
@@ -156,7 +154,7 @@ export default function MineriaPage() {
             </li>
           </ul>
         </div>
-      </div>
+      </div> */}
 
       {/* <div className="bg-red-700 text-white rounded-xl p-8 text-center">
         <h2 className="text-2xl font-bold mb-4">¿Interesado en nuestros servicios mineros?</h2>

@@ -10,8 +10,15 @@ export function Footer() {
           <div>
             <h3 className="text-lg sm:text-xl font-bold text-white mb-4">Comunidad Campesina Nuevo Amanecer</h3>
             <p className="mb-4 text-sm sm:text-base">
-              Liderando el desarrollo sostenible en ganadería, minería y agricultura con compromiso y visión de futuro.
+             Liderando el desarrollo sostenible con compromiso y visión de futuro.
             </p>
+            <div className="flex justify-center">
+              <img
+                src="/logo-icon-comunidad-campesina-nuevo-amanecer.png"
+                alt="Logo Comunidad Campesina Nuevo Amanecer"
+                className="w-20 sm:w-28"
+              />
+            </div>
             {/* <div className="flex space-x-4">
               <Link href="#" className="text-gray-400 hover:text-white">
                 <Facebook className="h-4 w-4 sm:h-5 sm:w-5" />

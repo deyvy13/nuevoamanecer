@@ -26,7 +26,7 @@ export default function GanaderiaPage() {
           </p>
         </div>
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
-          <Image src="/ganado1.png" alt="Ganadería sostenible" fill className="object-cover" />
+          <Image src="/ganaderia01.jpg" alt="Ganadería sostenible" fill className="object-cover" />
         </div>
       </div>
 

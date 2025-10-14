@@ -9,11 +9,11 @@ import { useAdmin } from "@/components/admin/admin-provider"
 
 const navItems = [
   { href: "/", label: "Inicio" },
-  { href: "/nosotros", label: "Nosotros" },
-  { href: "/directiva", label: "Directiva" },
-  { href: "/ganaderia", label: "Ganadería" },
+  { href: "/nosotros", label: "Nosotros" },  
   { href: "/mineria", label: "Minería" },
+  { href: "/ganaderia", label: "Ganadería" },
   { href: "/agricultura", label: "Agricultura" },
+  { href: "/directiva", label: "Directiva" },
   { href: "/contacto", label: "Contacto" },
 ]
 
