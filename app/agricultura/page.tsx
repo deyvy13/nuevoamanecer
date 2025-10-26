@@ -121,9 +121,9 @@ export default function AgriculturaPage() {
         {/* Haba */}
         <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
           <div className="bg-red-100 p-3 rounded-full mb-4 flex items-center justify-center">
-            <Image src="/haba.png" alt="Haba" width={50} height={50} className="rounded-full" />
+            <Image src="/trigo.png" alt="Haba" width={50} height={50} className="rounded-full" />
           </div>
-          <h3 className="text-xl font-semibold mb-2">Siembra de habas</h3>
+          <h3 className="text-xl font-semibold mb-2">Siembra de trigo</h3>
         </div>
       </div>
     </div>

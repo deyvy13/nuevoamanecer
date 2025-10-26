@@ -1,7 +1,23 @@
+"use client"
+import { useState, useEffect } from "react"
 import Image from "next/image"
 import { Check, Shield } from "lucide-react"
 
 export default function MineriaPage() {
+  const images = ["/mineria01.jpg?height=400&width=600", "/mina02.jpg?height=400&width=600"]
+  const [currentIndex, setCurrentIndex] = useState(0)
+
+  // Cambio automático cada 7 segundos
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % images.length)
+    }, 7000)
+    return () => clearInterval(interval)
+  }, [images.length])
+
+  const nextSlide = () => setCurrentIndex((prev) => (prev + 1) % images.length)
+  const prevSlide = () => setCurrentIndex((prev) => (prev - 1 + images.length) % images.length)
+
   return (
     <div className="container py-12 md:py-16 lg:py-20 px-4 md:px-6">
       <div className="max-w-3xl mx-auto mb-12 text-center">
@@ -17,13 +33,53 @@ export default function MineriaPage() {
         <div>
           <h2 className="text-2xl font-bold mb-4">Minería Responsable</h2>
           <p className="text-gray-700 mb-4">
-            La minería artesanal ha evolucionado de prácticas rudimentarias a métodos organizados y sostenibles, consolidando al oro como principal recurso y motor económico de nuestra comunidad. Su extracción responsable no solo genera oportunidades, sino que también permite financiar proyectos e infraestructura que fortalecen el bienestar colectivo. Gracias al compromiso de los mineros y al manejo cuidadoso de los recursos, hemos consolidado un modelo de desarrollo que integra tradición, progreso y respeto por el medio ambiente.
-
+            La minería artesanal ha evolucionado de prácticas rudimentarias a métodos organizados y sostenibles,
+            consolidando al oro como principal recurso y motor económico de nuestra comunidad. Su extracción
+            responsable no solo genera oportunidades, sino que también permite financiar proyectos e infraestructura
+            que fortalecen el bienestar colectivo. Gracias al compromiso de los mineros y al manejo cuidadoso de los
+            recursos, hemos consolidado un modelo de desarrollo que integra tradición, progreso y respeto por el medio
+            ambiente.
           </p>
         </div>
+
+        {/* 🔻 SLIDER DE IMÁGENES 🔻 */}
         <div className="relative h-[300px] md:h-[400px] rounded-lg overflow-hidden shadow-lg">
-          <Image src="/mineria01.jpg?height=400&width=600" alt="Minería responsable" fill className="object-cover" />
+          <Image
+            key={currentIndex}
+            src={images[currentIndex]}
+            alt="Minería responsable"
+            fill
+            className="object-cover transition-opacity duration-700 ease-in-out"
+          />
+
+          {/* Botones de navegación */}
+          <button
+            onClick={prevSlide}
+            className="absolute left-3 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white text-gray-800 p-2 rounded-full shadow"
+          >
+            ‹
+          </button>
+          <button
+            onClick={nextSlide}
+            className="absolute right-3 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white text-gray-800 p-2 rounded-full shadow"
+          >
+            ›
+          </button>
+
+          {/* Indicadores inferiores */}
+          <div className="absolute bottom-3 left-0 right-0 flex justify-center space-x-2">
+            {images.map((_, idx) => (
+              <button
+                key={idx}
+                onClick={() => setCurrentIndex(idx)}
+                className={`w-3 h-3 rounded-full ${
+                  idx === currentIndex ? "bg-red-700" : "bg-gray-300"
+                }`}
+              ></button>
+            ))}
+          </div>
         </div>
+        {/* 🔺 FIN DEL SLIDER 🔺 */}
       </div>
 
       <div className="bg-gray-50 rounded-xl p-8 mb-16">
@@ -32,7 +88,8 @@ export default function MineriaPage() {
           <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold mb-3 text-red-700">Exploración Minera</h3>
             <p className="text-gray-700 mb-4">
-              Realizamos cateos y estudios topográficos con métodos modernos que optimizan la búsqueda de vetas y minimizan el impacto ambiental, garantizando una planificación responsable antes de cada extracción.
+              Realizamos cateos y estudios topográficos con métodos modernos que optimizan la búsqueda de vetas y
+              minimizan el impacto ambiental, garantizando una planificación responsable antes de cada extracción.
             </p>
             {/* <ul className="space-y-2">
               <li className="flex items-start">
@@ -52,7 +109,8 @@ export default function MineriaPage() {
           <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold mb-3 text-red-700">Explotación Minera</h3>
             <p className="text-gray-700 mb-4">
-              Con base en la exploración previa, extraemos minerales con equipos adecuados y personal capacitado, priorizando la seguridad, la eficiencia y prácticas sostenibles que protegen nuestro entorno.
+              Con base en la exploración previa, extraemos minerales con equipos adecuados y personal capacitado,
+              priorizando la seguridad, la eficiencia y prácticas sostenibles que protegen nuestro entorno.
             </p>
             {/* <ul className="space-y-2">
               <li className="flex items-start">
@@ -71,7 +129,10 @@ export default function MineriaPage() {
           </div>
           <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold mb-3 text-red-700">Comercialización de Minerales</h3>
-            <p className="text-gray-700 mb-4">Una vez realizado el anterior proceso, nuestra comunidad realiza la venta directa a los titulares de las concesiones interesadas.</p>
+            <p className="text-gray-700 mb-4">
+              Una vez realizado el anterior proceso, nuestra comunidad realiza la venta directa a los titulares de las
+              concesiones interesadas.
+            </p>
             {/* <ul className="space-y-2">
               <li className="flex items-start">
                 <Check className="h-5 w-5 text-green-600 mr-2 mt-0.5" />
@@ -99,7 +160,8 @@ export default function MineriaPage() {
             </div>
             <h3 className="text-xl font-semibold mb-2">Protección Ambiental</h3>
             <p className="text-gray-700">
-              Realizamos una minería sostenible y eficiente, comprometidos con la reducción del impacto ambiental y el respeto por la flora y fauna local.
+              Realizamos una minería sostenible y eficiente, comprometidos con la reducción del impacto ambiental y el
+              respeto por la flora y fauna local.
             </p>
           </div>
           <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
@@ -108,8 +170,8 @@ export default function MineriaPage() {
             </div>
             <h3 className="text-xl font-semibold mb-2">Rehabilitación de Tierras</h3>
             <p className="text-gray-700">
-              Restauramos las áreas mineras una vez finalizadas las operaciones, devolviendo la tierra
-              a su estado natural o mejorándola, además de limpiar cualquier residuo.
+              Restauramos las áreas mineras una vez finalizadas las operaciones, devolviendo la tierra a su estado
+              natural o mejorándola, además de limpiar cualquier residuo.
             </p>
           </div>
           <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 flex flex-col items-center text-center">
@@ -118,7 +180,8 @@ export default function MineriaPage() {
             </div>
             <h3 className="text-xl font-semibold mb-2">Desarrollo Comunitario</h3>
             <p className="text-gray-700">
-              Brindamos una mejor calidad de vida a nuestros comuneros mediante la generación de empleo, el desarrollo de infraestructura y la mejora continua de nuestra comunidad.
+              Brindamos una mejor calidad de vida a nuestros comuneros mediante la generación de empleo, el desarrollo
+              de infraestructura y la mejora continua de nuestra comunidad.
             </p>
           </div>
         </div>

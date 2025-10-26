@@ -25,7 +25,7 @@ export default function DirectivaPage() {
     {
       nombre: "Luis Alberto Contreras Soplas",
       cargo: "Secretario",
-      bio: "Se encarga de redactar las actas de las reuniones, llevar los registros oficiales, conservar la documentación y garantizar la comunicación interna de la comunidad.",
+      bio: "Se encarga de redactar las actas de las reuniones, es responsable del libro de actas y del libro de padrones; lleva los registros oficiales, conserva la documentación y garantiza la comunicación interna de la comunidad.",
     },
     {
       nombre: "Royser Calderón Romero",
